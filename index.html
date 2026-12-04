@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rishi Promoters — Bespoke Houses &amp; Independent Bungalows</title>
+  <meta name="description" content="Rishi Promoters designs, builds, and sells bespoke independent houses and luxury bungalows crafted with natural stone, seasoned timber, and enduring architectural proportion." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Architectural Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#hero-track" class="brand-lockup" aria-label="Rishi Promoters Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name">RISHI PROMOTERS</span>
+          <span class="brand-sub">HOUSES &amp; BUNGALOWS</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
+        <a href="#ethos">Philosophy</a>
+        <a href="#residences">Residences</a>
+        <a href="#craftsmanship">Craftsmanship</a>
+        <a href="#process">Process</a>
+        <a href="#inquire">Inquire</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#inquire" class="btn btn-outline-light" id="header-cta">Schedule Viewing</a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile Navigation">
+      <a href="#ethos">01 / Philosophy</a>
+      <a href="#residences">02 / Residences</a>
+      <a href="#craftsmanship">03 / Craftsmanship</a>
+      <a href="#process">04 / Process</a>
+      <a href="#inquire">05 / Inquire</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Hero Video Track with Autoplay on Open + Scroll Choreography -->
+    <section class="hero-track" id="hero-track" aria-label="Rishi Promoters Hero Showcase">
+      <div class="hero-sticky" id="hero-sticky">
+        <div class="hero-frame" id="hero-frame">
+          <div class="hero-video-wrap" id="hero-video-wrap">
+            <video
+              id="hero-video"
+              class="hero-video"
+              src="assets/hero.mp4"
+              autoplay
+              muted
+              playsinline
+              loop
+              preload="auto"
+            ></video>
+            <div class="hero-scrim" id="hero-scrim"></div>
+          </div>
+
+          <!-- Architectural Corner Hairlines (visible as frame insets on scroll) -->
+          <div class="frame-border" id="frame-border" aria-hidden="true"></div>
+
+          <!-- Opening Hero Editorial Overlay (Visible at Scroll = 0) -->
+          <div class="hero-overlay hero-act-0" id="hero-act-0">
+            <div class="hero-kicker">
+              <span class="kicker-rule"></span>
+              <span>RESIDENTIAL DEVELOPERS &amp; BUILDERS</span>
+            </div>
+            <h1 class="hero-title">
+              Houses &amp; Bungalows<br />
+              <em>Built to Endure</em>
+            </h1>
+            <p class="hero-lead">
+              Rishi Promoters designs, builds, and delivers private independent houses and spacious bungalows rooted in natural stone, warm light, and lasting structural integrity.
+            </p>
+            <div class="hero-cta-row">
+              <a href="#residences" class="btn btn-primary">Explore Residences</a>
+              <a href="#inquire" class="btn btn-ghost">Book a Site Visit</a>
+            </div>
+          </div>
+
+          <!-- Scroll Act I Overlay -->
+          <div class="hero-scroll-caption" id="hero-act-1" aria-hidden="true">
+            <div class="caption-index">01 / ARCHITECTURAL PROPORTION</div>
+            <h2>Designed Around Light, Setbacks, and Natural Airflow</h2>
+            <p>
+              Every Rishi Promoters residence balances generous plot footprints with cross-ventilated interiors, deep verandas, and quiet indoor-outdoor living.
+            </p>
+          </div>
+
+          <!-- Scroll Act II Overlay -->
+          <div class="hero-scroll-caption" id="hero-act-2" aria-hidden="true">
+            <div class="caption-index">02 / INDEPENDENT BUNGALOWS &amp; HOUSES</div>
+            <h2>Private Freehold Homes Ready for Generations</h2>
+            <p>
+              From single-story courtyard bungalows to two-story family houses, every property is delivered with clear title deeds and precision engineering.
+            </p>
+          </div>
+
+          <!-- Bottom Bar: Scroll Indicator + Video Scroll Telemetry -->
+          <div class="hero-footer-bar">
+            <div class="scroll-cue" id="scroll-cue">
+              <span class="scroll-line" aria-hidden="true"></span>
+              <span class="scroll-label">SCROLL TO EXPLORE</span>
+            </div>
+
+            <div class="video-controls">
+              <span class="telemetry-text" id="hero-mode-label">AUTOPLAY</span>
+              <span class="telemetry-divider" aria-hidden="true">/</span>
+              <span class="telemetry-time" id="hero-timecode">00:00</span>
+              <button type="button" class="btn-control" id="hero-play-toggle" aria-label="Toggle video playback">
+                PAUSE
+              </button>
+            </div>
+          </div>
+
+          <!-- Hairline Scroll Progress Bar -->
+          <div class="hero-progress-track" aria-hidden="true">
+            <div class="hero-progress-fill" id="hero-progress-fill"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Ethos & Key Metrics -->
+    <section class="section-ethos" id="ethos">
+      <div class="container">
+        <div class="ethos-grid">
+          <div class="ethos-label-col">
+            <div class="section-index">01 / PHILOSOPHY</div>
+            <h2 class="section-title">Architecture Without Compromise</h2>
+          </div>
+          <div class="ethos-copy-col">
+            <p class="manifesto-lead">
+              A home should feel grounded from the moment you step through its gate. At Rishi Promoters, we never build crowded high-rises—we specialize exclusively in independent houses and low-density bungalows on prime residential plots.
+            </p>
+            <p class="manifesto-body">
+              Each residence is engineered from soil testing upward: deep monolithic foundations, insulated double-wall masonry, seasoned hardwood joinery, and private landscaped lawns designed to mature gracefully over decades.
+            </p>
+          </div>
+        </div>
+
+        <div class="metrics-strip">
+          <div class="metric-item">
+            <span class="metric-num">38+</span>
+            <span class="metric-label">Years Building Independent Homes</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-num">420+</span>
+            <span class="metric-label">Houses &amp; Bungalows Delivered</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-num">14</span>
+            <span class="metric-label">Gated Residential Enclaves</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-num">100%</span>
+            <span class="metric-label">Clear Freehold Title &amp; RERA Verified</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Residences & Bungalows Portfolio -->
+    <section class="section-residences" id="residences">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <div class="section-index">02 / PORTFOLIO</div>
+            <h2 class="section-title">Signature Houses &amp; Bungalows</h2>
+          </div>
+
+          <!-- Architectural Underline Filter Tabs (Zero Pills) -->
+          <div class="filter-tabs" role="tablist" aria-label="Property Category Filter">
+            <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">All Properties</button>
+            <button type="button" class="filter-tab" data-filter="bungalow" role="tab" aria-selected="false">Independent Bungalows</button>
+            <button type="button" class="filter-tab" data-filter="house" role="tab" aria-selected="false">Signature Houses</button>
+            <button type="button" class="filter-tab" data-filter="ready" role="tab" aria-selected="false">Ready for Possession</button>
+          </div>
+        </div>
+
+        <div class="property-grid" id="property-grid">
+          <!-- Property 01 -->
+          <article class="property-card" data-category="bungalow ready">
+            <div class="property-media">
+              <img src="assets/bungalow-courtyard.jpg" alt="The Courtyard Bungalow in Palm Grove Enclave" loading="lazy" />
+              <div class="property-corner-index">01</div>
+            </div>
+            <div class="property-body">
+              <div class="property-meta-line">INDEPENDENT BUNGALOW &nbsp;/&nbsp; READY FOR POSSESSION</div>
+              <h3 class="property-title">The Courtyard Bungalow</h3>
+              <p class="property-location">Palm Grove Enclave, Sector 14</p>
+              <p class="property-desc">
+                Single-level living wrapped around a private stone reflection courtyard, featuring deep teak eaves, full-height sliding glazing, and manicured perimeter gardens.
+              </p>
+              <dl class="property-specs">
+                <div>
+                  <dt>Plot Area</dt>
+                  <dd>6,400 sq. ft.</dd>
+                </div>
+                <div>
+                  <dt>Built-Up</dt>
+                  <dd>4,150 sq. ft.</dd>
+                </div>
+                <div>
+                  <dt>Layout</dt>
+                  <dd>4 Bed &middot; Study</dd>
+                </div>
+                <div>
+                  <dt>Facing</dt>
+                  <dd>East Facing</dd>
+                </div>
+              </dl>
+              <div class="property-footer">
+                <span class="property-price">INR 4.85 Cr Onwards</span>
+                <button type="button" class="btn-inline inquire-trigger" data-property="The Courtyard Bungalow (Sector 14)">
+                  Request Floor Plan
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.25" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Property 02 -->
+          <article class="property-card" data-category="house ready">
+            <div class="property-media">
+              <img src="assets/house-limestone.jpg" alt="The Limestone House at Heritage Avenue" loading="lazy" />
+              <div class="property-corner-index">02</div>
+            </div>
+            <div class="property-body">
+              <div class="property-meta-line">SIGNATURE HOUSE &nbsp;/&nbsp; READY FOR POSSESSION</div>
+              <h3 class="property-title">The Limestone House</h3>
+              <p class="property-location">Heritage Avenue, Greenridge</p>
+              <p class="property-desc">
+                Two-story contemporary family house clad in honed travertine and bronze sun-breakers, complete with cantilevered terrace lounge and two-car granite driveway.
+              </p>
+              <dl class="property-specs">
+                <div>
+                  <dt>Plot Area</dt>
+                  <dd>4,800 sq. ft.</dd>
+                </div>
+                <div>
+                  <dt>Built-Up</dt>
+                  <dd>4,920 sq. ft.</dd>
+                </div>
+                <div>
+                  <dt>Layout</dt>
+                  <dd>5 Bed &middot; Terrace</dd>
+                </div>
+                <div>
+                  <dt>Facing</dt>
+                  <dd>North Facing</dd>
+                </div>
+              </dl>
+              <div class="property-footer">
+                <span class="property-price">INR 4.20 Cr Onwards</span>
+                <button type="button" class="btn-inline inquire-trigger" data-property="The Limestone House (Greenridge)">
+                  Request Floor Plan
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.25" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Property 03 -->
+          <article class="property-card" data-category="bungalow">
+            <div class="property-media">
+              <img src="assets/bungalow-veranda.jpg" alt="The Veranda Estate Bungalow at Banyan Meadow" loading="lazy" />
+              <div class="property-corner-index">03</div>
+            </div>
+            <div class="property-body">
+              <div class="property-meta-line">INDEPENDENT BUNGALOW &nbsp;/&nbsp; NEARING COMPLETION</div>
+              <h3 class="property-title">The Veranda Estate</h3>
+              <p class="property-location">Banyan Meadow, West Hills</p>
+              <p class="property-desc">
+                Expansive pavilion-style bungalow featuring double-height timber rafters, wide colonnaded stone verandas, and an uninterrupted 3,200 sq. ft. private lawn.
+              </p>
+              <dl class="property-specs">
+                <div>
+                  <dt>Plot Area</dt>
+                  <dd>9,200 sq. ft.</dd>
+                </div>
+                <div>
+                  <dt>Built-Up</dt>
+                  <dd>5,600 sq. ft.</dd>
+                </div>
+                <div>
+                  <dt>Layout</dt>
+                  <dd>5 Bed &middot; Pavilion</dd>
+                </div>
+                <div>
+                  <dt>Facing</dt>
+                  <dd>North-East</dd>
+                </div>
+              </dl>
+              <div class="property-footer">
+                <span class="property-price">INR 6.40 Cr Onwards</span>
+                <button type="button" class="btn-inline inquire-trigger" data-property="The Veranda Estate (West Hills)">
+                  Request Floor Plan
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.25" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Property 04 -->
+          <article class="property-card" data-category="house">
+            <div class="property-media">
+              <img src="assets/house-terrace.jpg" alt="The Atrium Villa House at Cedar Park" loading="lazy" />
+              <div class="property-corner-index">04</div>
+            </div>
+            <div class="property-body">
+              <div class="property-meta-line">SIGNATURE HOUSE &nbsp;/&nbsp; CUSTOM BUILD ALLOCATION</div>
+              <h3 class="property-title">The Atrium Residence</h3>
+              <p class="property-location">Cedar Park, South Avenue</p>
+              <p class="property-desc">
+                Sunlight-filled two-story town-estate house anchored by a central skylight staircase, private home office wing, and custom stone-clad boundary walls.
+              </p>
+              <dl class="property-specs">
+                <div>
+                  <dt>Plot Area</dt>
+                  <dd>4,200 sq. ft.</dd>
+                </div>
+                <div>
+                  <dt>Built-Up</dt>
+                  <dd>4,450 sq. ft.</dd>
+                </div>
+                <div>
+                  <dt>Layout</dt>
+                  <dd>4 Bed &middot; Atrium</dd>
+                </div>
+                <div>
+                  <dt>Facing</dt>
+                  <dd>East Facing</dd>
+                </div>
+              </dl>
+              <div class="property-footer">
+                <span class="property-price">INR 3.75 Cr Onwards</span>
+                <button type="button" class="btn-inline inquire-trigger" data-property="The Atrium Residence (Cedar Park)">
+                  Request Floor Plan
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.25" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Craftsmanship & Material Standards (Dark Architectural Contrast Band) -->
+    <section class="section-craftsmanship" id="craftsmanship">
+      <div class="container">
+        <div class="craft-header">
+          <div class="section-index section-index-light">03 / CRAFTSMANSHIP</div>
+          <h2 class="section-title section-title-light">Honest Materials, Precision Execution</h2>
+          <p class="craft-intro">
+            Every Rishi Promoters house and bungalow is constructed under direct site supervision using certified structural steel, natural stone, and architectural-grade timber.
+          </p>
+        </div>
+
+        <div class="craft-grid">
+          <div class="craft-item">
+            <div class="craft-num">01</div>
+            <h3>Monolithic RCC Frame</h3>
+            <p>Earthquake-resistant structural framing engineered above seismic zone standards with independent geotechnical soil testing per plot.</p>
+          </div>
+          <div class="craft-item">
+            <div class="craft-num">02</div>
+            <h3>Natural Stone &amp; Teak</h3>
+            <p>Hand-selected Kota, limestone, and flamed granite paired with kiln-seasoned Burma teak doors and architectural bronze hardware.</p>
+          </div>
+          <div class="craft-item">
+            <div class="craft-num">03</div>
+            <h3>Thermal &amp; Acoustic Calm</h3>
+            <p>Double-layered insulated exterior walls, deep shading eaves, and double-glazed acoustic windows keep interiors cool and serene year-round.</p>
+          </div>
+          <div class="craft-item">
+            <div class="craft-num">04</div>
+            <h3>Private Green Setbacks</h3>
+            <p>Every bungalow includes dedicated rainwater harvesting pits, native mature trees, and private driveway access with underground utilities.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Acquisition & Build Process -->
+    <section class="section-process" id="process">
+      <div class="container">
+        <div class="process-top">
+          <div class="section-index">04 / PROCESS</div>
+          <h2 class="section-title">From Plot Selection to Handover</h2>
+        </div>
+
+        <div class="process-steps">
+          <div class="process-step">
+            <span class="step-tag">STEP 01</span>
+            <h3>Private Site Walk</h3>
+            <p>Tour completed bungalows and available corner plots in person with our senior architect and project lead.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-tag">STEP 02</span>
+            <h3>Tailored Floor Plan</h3>
+            <p>Select a ready-to-move home or customize room dimensions, stone finishes, and garden layout on your chosen plot.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-tag">STEP 03</span>
+            <h3>Transparent Milestones</h3>
+            <p>Receive stage-wise photographic engineering logs, material test certificates, and clear legal documentation.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-tag">STEP 04</span>
+            <h3>Keys &amp; Five-Year Care</h3>
+            <p>Move into a thoroughly inspected home backed by a 10-year structural warranty and dedicated estate maintenance.</p>
+          </div>
+        </div>
+
+        <!-- Editorial Testimonial Switcher -->
+        <div class="testimonial-band">
+          <div class="testimonial-quote-wrap">
+            <span class="quote-label">HOMEOWNER PERSPECTIVE</span>
+            <blockquote class="testimonial-quote" id="testimonial-quote">
+              "Walking into our Rishi Promoters bungalow feels calm at every hour of the day. The natural light in the courtyard and the solidity of the stonework are unmatched."
+            </blockquote>
+            <div class="testimonial-author" id="testimonial-author">
+              Dr. Arvind &amp; Meera Kulkarni — Palm Grove Enclave, Sector 14
+            </div>
+          </div>
+          <div class="testimonial-controls">
+            <button type="button" class="btn-square" id="quote-prev" aria-label="Previous Testimonial">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M13 8H3M3 8L7.5 3.5M3 8L7.5 12.5" stroke="currentColor" stroke-width="1.25" />
+              </svg>
+            </button>
+            <button type="button" class="btn-square" id="quote-next" aria-label="Next Testimonial">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.25" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Private Inquiry & Site Visit Form -->
+    <section class="section-inquire" id="inquire">
+      <div class="container">
+        <div class="inquire-grid">
+          <div class="inquire-info">
+            <div class="section-index">05 / PRIVATE CONSULTATION</div>
+            <h2 class="section-title">Arrange a Private Viewing</h2>
+            <p class="inquire-copy">
+              Speak directly with the Rishi Promoters advisory team to receive detailed floor plans, site availability, and schedule a private walkthrough of our completed bungalows and houses.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-block">
+                <span class="contact-label">STUDIO ADDRESS</span>
+                <p>Rishi Promoters House, 18 Residency Road<br />Greenridge Estate District, 411001</p>
+              </div>
+              <div class="contact-block">
+                <span class="contact-label">DIRECT DESK</span>
+                <p>+91 20 4850 9200<br />advisory@rishipromoters.com</p>
+              </div>
+              <div class="contact-block">
+                <span class="contact-label">VIEWING HOURS</span>
+                <p>Tuesday – Sunday, 10:00 AM to 6:30 PM<br />Private appointments on Mondays</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="inquire-form-wrap">
+            <form class="inquire-form" id="inquire-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="full-name">Full Name</label>
+                  <input type="text" id="full-name" name="fullName" placeholder="Enter your full name" required />
+                </div>
+                <div class="form-field">
+                  <label for="phone">Phone Number</label>
+                  <input type="tel" id="phone" name="phone" placeholder="+91 98000 00000" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email" placeholder="name@domain.com" required />
+                </div>
+                <div class="form-field">
+                  <label for="interest">Residence Preference</label>
+                  <select id="interest" name="interest">
+                    <option value="Independent Bungalow">Independent Bungalow</option>
+                    <option value="Signature Two-Story House">Signature Two-Story House</option>
+                    <option value="Custom Build on Plot">Custom Build on Residential Plot</option>
+                    <option value="The Courtyard Bungalow (Sector 14)">The Courtyard Bungalow (Sector 14)</option>
+                    <option value="The Limestone House (Greenridge)">The Limestone House (Greenridge)</option>
+                    <option value="The Veranda Estate (West Hills)">The Veranda Estate (West Hills)</option>
+                    <option value="The Atrium Residence (Cedar Park)">The Atrium Residence (Cedar Park)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="notes">Preferred Viewing Date or Requirements</label>
+                <textarea id="notes" name="notes" rows="4" placeholder="Share preferred plot size, number of bedrooms, or a convenient date to visit..."></textarea>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-dark">Submit Viewing Request</button>
+                <span class="form-note">Direct response within one business day.</span>
+              </div>
+
+              <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Architectural Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="brand-name">RISHI PROMOTERS</div>
+          <p>Independent houses and bespoke bungalows built with architectural discipline and clear freehold ownership.</p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <span class="footer-heading">NAVIGATION</span>
+            <a href="#ethos">Philosophy</a>
+            <a href="#residences">Residences</a>
+            <a href="#craftsmanship">Craftsmanship</a>
+            <a href="#process">Build Process</a>
+          </div>
+          <div>
+            <span class="footer-heading">PROPERTIES</span>
+            <a href="#residences">Courtyard Bungalow</a>
+            <a href="#residences">Limestone House</a>
+            <a href="#residences">Veranda Estate</a>
+            <a href="#residences">Atrium Residence</a>
+          </div>
+          <div>
+            <span class="footer-heading">CONTACT</span>
+            <a href="#inquire">Schedule Viewing</a>
+            <a href="mailto:advisory@rishipromoters.com">advisory@rishipromoters.com</a>
+            <a href="tel:+912048509200">+91 20 4850 9200</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Rishi Promoters. All rights reserved.</span>
+        <span>RERA Registered Residential Developments &middot; Clear Title Guarantee</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
